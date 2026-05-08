@@ -1,0 +1,341 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0d0d0d;
+    color: #eee;
+    /* LOGO BARBERKU */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo span {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: gold;
+    font-weight: bold;
+}
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(0,0,0,0.9);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: gold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* SLIDER */
+.slider {
+    position: relative;
+}
+
+.slider img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+/* OVERLAY TEXT */
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.overlay h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: gold;
+}
+
+.overlay p {
+    font-size: 18px;
+}
+
+/* THUMBNAIL */
+.thumbnail {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.thumbnail img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.thumbnail img:hover {
+    transform: scale(1.1);
+    border: 2px solid gold;
+}
+
+/* CONTENT */
+.content {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.content h2 {
+    font-family: 'Playfair Display', serif;
+    color: gold;
+}
+
+.content img {
+    width: 500px;
+    border-radius: 105px;
+    margin-top: 20px;
+}
+
+/* TEAM */
+.team {
+    background: #111;
+    padding: 50px 10px;
+    text-align: center;
+}
+
+.team h2 {
+    color: gold;
+}
+
+.team-box {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 10px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(255,215,0,0.2);
+}
+
+.card img {
+    border-radius: 10%;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    text-align: center;
+    padding: 15px;
+    color: #aaa;
+}/* ABOUT HEADER */
+.about-header{
+    padding:80px 20px;
+    text-align:center;
+    background:#111;
+}
+
+.about-header h1{
+    font-size:3rem;
+    color:gold;
+    margin-bottom:15px;
+}
+
+.about-header p{
+    color:#ccc;
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* GALLERY */
+.haircut-gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+    gap:30px;
+
+    padding:70px 8%;
+    background:#181818;
+}
+
+/* CARD */
+.haircut-card{
+    background:#222;
+    border-radius:20px;
+    overflow:hidden;
+
+    transition:0.4s;
+}
+
+.haircut-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(255,215,0,0.2);
+}
+
+/* IMAGE */
+.haircut-card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+/* INFO */
+.haircut-info{
+    padding:20px;
+    text-align:center;
+}
+
+.haircut-info h3{
+    color:gold;
+    margin-bottom:10px;
+    font-size:1.4rem;
+}
+
+.haircut-info p{
+    color:#ccc;
+    line-height:1.7;
+    font-size:0.95rem;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .about-header h1{
+        font-size:2rem;
+    }
+
+    .haircut-card img{
+        height:280px;
+    }
+}
+/* HEADER */
+.contact-header{
+    text-align:center;
+    padding:80px 20px;
+    background:#111;
+}
+
+.contact-header h1{
+    font-size:3rem;
+    color:gold;
+}
+
+.contact-header p{
+    color:#ccc;
+    margin-top:10px;
+}
+
+/* CONTAINER */
+.contact-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+    padding:70px 8%;
+}
+
+/* BOX */
+.contact-box{
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.contact-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(255,215,0,0.2);
+}
+
+/* TEXT */
+.contact-box h2{
+    color:gold;
+    margin-bottom:10px;
+}
+
+.contact-box p{
+    color:#ccc;
+    margin-bottom:10px;
+}
+
+.contact-box span{
+    display:block;
+    margin-bottom:20px;
+    color:white;
+    font-weight:bold;
+}
+
+/* BUTTON */
+.contact-box a{
+    display:inline-block;
+    padding:10px 18px;
+    background:gold;
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.contact-box a:hover{
+    background:white;
+}
+
+/* ACTIVE MENU */
+nav ul li a.active{
+    color:gold;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .contact-header h1{
+        font-size:2rem;
+    }
+}
